@@ -1,0 +1,8 @@
+# Godot 4
+.godot/
+/build/
+/export/
+*.tmp
+
+# Godot 3 (legacy)
+.import/
