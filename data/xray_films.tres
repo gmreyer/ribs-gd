@@ -1,0 +1,255 @@
+[gd_resource type="Resource" script_class="XrayFilmsData" format=3 uid="uid://dl7th3cxrpvos"]
+
+[ext_resource type="Script" uid="uid://cvh3an18aohec" path="res://scripts/xray_films/body_part_row.gd" id="1_fg581"]
+[ext_resource type="Script" uid="uid://cbf50iq3u7on5" path="res://scripts/xray_films/rarity_row.gd" id="2_n8xd3"]
+[ext_resource type="Script" uid="uid://bh2ybpiq26tyn" path="res://scripts/xray_films/xray_films_data.gd" id="3_ghl5b"]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_u6k43"]
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_hu1uy"]
+width = 90
+height = 128
+noise = SubResource("FastNoiseLite_u6k43")
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_iqyd4"]
+seed = 1
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_441pp"]
+width = 90
+height = 128
+noise = SubResource("FastNoiseLite_iqyd4")
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_drw21"]
+seed = 2
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_cb8bf"]
+width = 90
+height = 128
+noise = SubResource("FastNoiseLite_drw21")
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_jdg30"]
+seed = 3
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_6swfs"]
+width = 90
+height = 128
+noise = SubResource("FastNoiseLite_jdg30")
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_17vb4"]
+seed = 4
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_m0pg4"]
+width = 90
+height = 128
+noise = SubResource("FastNoiseLite_17vb4")
+
+[sub_resource type="Resource" id="Resource_fg581"]
+script = ExtResource("1_fg581")
+images = Array[Texture2D]([SubResource("NoiseTexture2D_hu1uy"), SubResource("NoiseTexture2D_441pp"), SubResource("NoiseTexture2D_cb8bf"), SubResource("NoiseTexture2D_6swfs"), SubResource("NoiseTexture2D_m0pg4")])
+metadata/_custom_type_script = "uid://cvh3an18aohec"
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_1vbeu"]
+seed = 10
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_weob1"]
+width = 128
+height = 128
+noise = SubResource("FastNoiseLite_1vbeu")
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_m7w2a"]
+seed = 11
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_p6dw2"]
+width = 128
+height = 128
+noise = SubResource("FastNoiseLite_m7w2a")
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_buevp"]
+seed = 12
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_5tbq6"]
+width = 128
+height = 128
+noise = SubResource("FastNoiseLite_buevp")
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_tji4o"]
+seed = 13
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_bv0hs"]
+width = 128
+height = 128
+noise = SubResource("FastNoiseLite_tji4o")
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_3gewt"]
+seed = 14
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_7aqay"]
+width = 128
+height = 128
+noise = SubResource("FastNoiseLite_3gewt")
+
+[sub_resource type="Resource" id="Resource_n8xd3"]
+script = ExtResource("1_fg581")
+body_part = 1
+images = Array[Texture2D]([SubResource("NoiseTexture2D_weob1"), SubResource("NoiseTexture2D_p6dw2"), SubResource("NoiseTexture2D_5tbq6"), SubResource("NoiseTexture2D_bv0hs"), SubResource("NoiseTexture2D_7aqay")])
+metadata/_custom_type_script = "uid://cvh3an18aohec"
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_x2qm5"]
+seed = 20
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_xwqmw"]
+width = 128
+height = 90
+noise = SubResource("FastNoiseLite_x2qm5")
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_lrl04"]
+seed = 21
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_tiq3y"]
+width = 128
+height = 90
+noise = SubResource("FastNoiseLite_lrl04")
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_1je7u"]
+seed = 22
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_k2o1e"]
+width = 128
+height = 90
+noise = SubResource("FastNoiseLite_1je7u")
+
+[sub_resource type="Resource" id="Resource_ghl5b"]
+script = ExtResource("1_fg581")
+body_part = 2
+rarity = 1
+images = Array[Texture2D]([SubResource("NoiseTexture2D_xwqmw"), SubResource("NoiseTexture2D_tiq3y"), SubResource("NoiseTexture2D_k2o1e")])
+metadata/_custom_type_script = "uid://cvh3an18aohec"
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_1j4bd"]
+seed = 30
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_i4tq3"]
+width = 90
+height = 128
+noise = SubResource("FastNoiseLite_1j4bd")
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_6k14c"]
+seed = 31
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_lkjtr"]
+width = 90
+height = 128
+noise = SubResource("FastNoiseLite_6k14c")
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_r58yr"]
+seed = 32
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_674eo"]
+width = 90
+height = 128
+noise = SubResource("FastNoiseLite_r58yr")
+
+[sub_resource type="Resource" id="Resource_t11gw"]
+script = ExtResource("1_fg581")
+body_part = 3
+rarity = 1
+images = Array[Texture2D]([SubResource("NoiseTexture2D_i4tq3"), SubResource("NoiseTexture2D_lkjtr"), SubResource("NoiseTexture2D_674eo")])
+metadata/_custom_type_script = "uid://cvh3an18aohec"
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_igmy1"]
+seed = 40
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_cscij"]
+width = 90
+height = 128
+noise = SubResource("FastNoiseLite_igmy1")
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_erc6s"]
+seed = 41
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_ssctg"]
+width = 90
+height = 128
+noise = SubResource("FastNoiseLite_erc6s")
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_5olnv"]
+seed = 42
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_8a6s8"]
+width = 90
+height = 128
+noise = SubResource("FastNoiseLite_5olnv")
+
+[sub_resource type="Resource" id="Resource_hu1uy"]
+script = ExtResource("1_fg581")
+body_part = 4
+rarity = 1
+images = Array[Texture2D]([SubResource("NoiseTexture2D_cscij"), SubResource("NoiseTexture2D_ssctg"), SubResource("NoiseTexture2D_8a6s8")])
+metadata/_custom_type_script = "uid://cvh3an18aohec"
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_1p2f0"]
+seed = 50
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_gayvp"]
+width = 128
+height = 128
+noise = SubResource("FastNoiseLite_1p2f0")
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_dldhj"]
+seed = 51
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_38h8g"]
+width = 128
+height = 128
+noise = SubResource("FastNoiseLite_dldhj")
+
+[sub_resource type="Resource" id="Resource_u6k43"]
+script = ExtResource("1_fg581")
+body_part = 5
+rarity = 2
+images = Array[Texture2D]([SubResource("NoiseTexture2D_gayvp"), SubResource("NoiseTexture2D_38h8g")])
+metadata/_custom_type_script = "uid://cvh3an18aohec"
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_pehk4"]
+seed = 60
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_d831x"]
+width = 90
+height = 128
+noise = SubResource("FastNoiseLite_pehk4")
+
+[sub_resource type="Resource" id="Resource_441pp"]
+script = ExtResource("1_fg581")
+body_part = 6
+rarity = 2
+images = Array[Texture2D]([SubResource("NoiseTexture2D_d831x")])
+metadata/_custom_type_script = "uid://cvh3an18aohec"
+
+[sub_resource type="Resource" id="Resource_iqyd4"]
+script = ExtResource("2_n8xd3")
+prescription_weight = 8.0
+suspicion_mult = 1.0
+value_mult = 1.0
+metadata/_custom_type_script = "uid://cbf50iq3u7on5"
+
+[sub_resource type="Resource" id="Resource_8na43"]
+script = ExtResource("2_n8xd3")
+rarity = 1
+prescription_weight = 4.0
+suspicion_mult = 2.0
+value_mult = 1.5
+metadata/_custom_type_script = "uid://cbf50iq3u7on5"
+
+[sub_resource type="Resource" id="Resource_cb8bf"]
+script = ExtResource("2_n8xd3")
+rarity = 2
+prescription_weight = 1.0
+suspicion_mult = 2.5
+value_mult = 2.0
+metadata/_custom_type_script = "uid://cbf50iq3u7on5"
+
+[resource]
+script = ExtResource("3_ghl5b")
+body_parts = Array[ExtResource("1_fg581")]([SubResource("Resource_fg581"), SubResource("Resource_n8xd3"), SubResource("Resource_ghl5b"), SubResource("Resource_t11gw"), SubResource("Resource_hu1uy"), SubResource("Resource_u6k43"), SubResource("Resource_441pp")])
+rarities = Array[ExtResource("2_n8xd3")]([SubResource("Resource_iqyd4"), SubResource("Resource_8na43"), SubResource("Resource_cb8bf")])
+metadata/_custom_type_script = "uid://bh2ybpiq26tyn"

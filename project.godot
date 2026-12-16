@@ -13,6 +13,10 @@ config_version=5
 config/name="Ribs"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 
+[autoload]
+
+XrayFilms="*uid://b0xq73hysm0qf"
+
 [rendering]
 
 renderer/rendering_method="gl_compatibility"
