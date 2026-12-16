@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://capta7x7oe307"]
+
+[ext_resource type="Script" uid="uid://d0dy2rvttae87" path="res://scripts/black_market/offer_card.gd" id="1_pugnx"]
+
+[node name="OfferCard" type="PanelContainer" unique_id=1538504890]
+offset_right = 244.0
+offset_bottom = 244.0
+script = ExtResource("1_pugnx")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=730432898]
+layout_mode = 2
+
+[node name="Cover" type="TextureRect" parent="VBoxContainer" unique_id=2000035988]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TitleLabel" type="Label" parent="VBoxContainer" unique_id=1285773078]
+layout_mode = 2
+
+[node name="PopularityLabel" type="Label" parent="VBoxContainer" unique_id=6114807]
+layout_mode = 2
+
+[node name="PriceLabel" type="Label" parent="VBoxContainer" unique_id=1465082253]
+layout_mode = 2
+
+[node name="BuyButton" type="Button" parent="VBoxContainer" unique_id=1633697729]
+layout_mode = 2
+text = "purchase"

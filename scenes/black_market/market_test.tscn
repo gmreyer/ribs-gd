@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://dx6estdkfvppl"]
+
+[ext_resource type="Script" uid="uid://7p5b003bqd3q" path="res://scripts/black_market/market_test.gd" id="1_dc0hl"]
+[ext_resource type="PackedScene" uid="uid://bynytku8secx2" path="res://scenes/black_market/market_screen.tscn" id="2_i4aqe"]
+
+[node name="MarketTest" type="VBoxContainer" unique_id=326010851]
+custom_minimum_size = Vector2(388, 0)
+script = ExtResource("1_dc0hl")
+
+[node name="MarketScreen" parent="." unique_id=1468841592 instance=ExtResource("2_i4aqe")]
+layout_mode = 2
+
+[node name="RecordCollectionList" type="ItemList" parent="." unique_id=1031170842]
+custom_minimum_size = Vector2(128, 160)
+layout_mode = 2
+fixed_icon_size = Vector2i(48, 48)
+
+[node name="OpenEventButton" type="Button" parent="." unique_id=1624976927]
+layout_mode = 2
+text = "start event"
+
+[node name="CloseEventButton" type="Button" parent="." unique_id=1400191176]
+layout_mode = 2
+text = "stop event"
+
+[node name="AddMoneyButton" type="Button" parent="." unique_id=2089732782]
+layout_mode = 2
+text = "+ money"
