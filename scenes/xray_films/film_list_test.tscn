@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://bw5xkfv5x32oh"]
+
+[ext_resource type="Script" uid="uid://bhssc32askd5h" path="res://scripts/xray_films/film_list_test.gd" id="1_u8rd7"]
+[ext_resource type="PackedScene" uid="uid://d2m57q40e3h7" path="res://scenes/xray_films/film_list.tscn" id="2_idea8"]
+
+[node name="Control" type="Control" unique_id=176883654]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_u8rd7")
+
+[node name="FilmList" parent="." unique_id=1652565672 instance=ExtResource("2_idea8")]
+custom_minimum_size = Vector2(600, 180)
+layout_mode = 0
+
+[node name="BodyPartOption" type="OptionButton" parent="." unique_id=2068037305]
+layout_mode = 0
+offset_left = 995.0
+offset_top = 404.0
+offset_right = 1145.0
+offset_bottom = 444.0
+
+[node name="AddRandomButton" type="Button" parent="." unique_id=139333927]
+layout_mode = 0
+offset_left = 995.0
+offset_top = 474.0
+offset_right = 1145.0
+offset_bottom = 549.0
+text = "+ random film"
+
+[node name="AddBodyPartButton" type="Button" parent="." unique_id=592756253]
+layout_mode = 0
+offset_left = 995.0
+offset_top = 564.0
+offset_right = 1145.0
+offset_bottom = 639.0
+text = "+ film"

@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://d2m57q40e3h7"]
+
+[ext_resource type="Script" uid="uid://bv7sq4w4l818q" path="res://scripts/xray_films/film_list.gd" id="1_isy80"]
+
+[node name="FilmList" type="ScrollContainer" unique_id=430724220]
+offset_right = 600.0
+offset_bottom = 180.0
+horizontal_scroll_mode = 0
+script = ExtResource("1_isy80")
+
+[node name="Grid" type="GridContainer" parent="." unique_id=813642465]
+layout_mode = 2
+size_flags_horizontal = 3
+columns = 3

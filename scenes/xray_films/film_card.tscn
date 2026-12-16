@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://bmxwl7fuyii2o"]
+
+[ext_resource type="Script" uid="uid://bvj7n5wl5ml50" path="res://scripts/xray_films/film_card.gd" id="1_ms0dw"]
+
+[sub_resource type="Gradient" id="Gradient_ikh67"]
+offsets = PackedFloat32Array(0.0029411765, 1)
+colors = PackedColorArray(0, 0, 0, 1, 0.96003634, 2.9648543e-05, 0.67593855, 1)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_3xleb"]
+seed = 123456789
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_dgktj"]
+width = 128
+height = 128
+noise = SubResource("FastNoiseLite_3xleb")
+color_ramp = SubResource("Gradient_ikh67")
+
+[node name="FilmCard" type="PanelContainer" unique_id=1393802677]
+custom_minimum_size = Vector2(150, 180)
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_ms0dw")
+rarity_colors = Dictionary[int, Color]({
+0: Color(0.7176471, 0.7137255, 0.7607843, 1),
+1: Color(0.47058824, 0.5882353, 0.78431374, 1),
+2: Color(0.78431374, 0.19607843, 0.47058824, 1)
+})
+placeholder_image = SubResource("NoiseTexture2D_dgktj")
+hover_scale = 2.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=422416074]
+layout_mode = 2
+
+[node name="Image" type="TextureRect" parent="VBoxContainer" unique_id=1362833185]
+custom_minimum_size = Vector2(90, 128)
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="BodyPartLabel" type="Label" parent="VBoxContainer" unique_id=634372208]
+layout_mode = 2
+horizontal_alignment = 1
+clip_text = true
+text_overrun_behavior = 3
+
+[node name="RarityLabel" type="Label" parent="VBoxContainer" unique_id=361449546]
+layout_mode = 2
+horizontal_alignment = 1
+clip_text = true
+text_overrun_behavior = 3

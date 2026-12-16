@@ -228,8 +228,6 @@ metadata/_custom_type_script = "uid://cvh3an18aohec"
 [sub_resource type="Resource" id="Resource_iqyd4"]
 script = ExtResource("2_n8xd3")
 prescription_weight = 8.0
-suspicion_mult = 1.0
-value_mult = 1.0
 metadata/_custom_type_script = "uid://cbf50iq3u7on5"
 
 [sub_resource type="Resource" id="Resource_8na43"]
