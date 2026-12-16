@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="BlackMarketData" format=3 uid="uid://bg7v6dhw33olr"]
+
+[ext_resource type="Script" uid="uid://c3uou81jtvk7i" path="res://scripts/black_market/original_record.gd" id="1_y34qh"]
+[ext_resource type="Script" uid="uid://c1yqwy03aqtxi" path="res://scripts/black_market/black_market_data.gd" id="2_j5m2a"]
+[ext_resource type="Resource" uid="uid://beam32vu8qtje" path="res://data/original_records/boogie_party.tres" id="2_uihrr"]
+[ext_resource type="Resource" uid="uid://bj3hpuja25x0p" path="res://data/original_records/deuces.tres" id="3_a55g3"]
+[ext_resource type="Resource" uid="uid://bjg8bn3vrdpse" path="res://data/original_records/george_street_shuffle.tres" id="4_d8skw"]
+[ext_resource type="Resource" uid="uid://24pesqt1adr2" path="res://data/original_records/jazz_brunch.tres" id="5_hlhth"]
+[ext_resource type="Resource" uid="uid://spqubdjut33a" path="res://data/original_records/maple_leaf_rag.tres" id="6_hf3ah"]
+[ext_resource type="Resource" uid="uid://dg1g104r4agtb" path="res://data/original_records/sock_hop.tres" id="7_ghnu7"]
+[ext_resource type="Resource" uid="uid://gfbrht6s6wqc" path="res://data/original_records/surf_shimmy.tres" id="8_5ibwf"]
+
+[resource]
+script = ExtResource("2_j5m2a")
+original_records = Array[ExtResource("1_y34qh")]([ExtResource("2_uihrr"), ExtResource("3_a55g3"), ExtResource("4_d8skw"), ExtResource("5_hlhth"), ExtResource("6_hf3ah"), ExtResource("7_ghnu7"), ExtResource("8_5ibwf")])
+starting_record = ExtResource("2_uihrr")
+starting_money = 1000
+offer_count_min = 2
+offer_count_max = 3
+melody_length_min_sec = 20.0
+melody_length_max_sec = 60.0
+metadata/_custom_type_script = "uid://c1yqwy03aqtxi"

@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="OriginalRecord" format=3 uid="uid://beam32vu8qtje"]
+
+[ext_resource type="Script" uid="uid://c3uou81jtvk7i" path="res://scripts/black_market/original_record.gd" id="1_bodv6"]
+[ext_resource type="Texture2D" uid="uid://b5qnoct1wuun8" path="res://art/covers/boogie_party.png" id="1_d3hc5"]
+[ext_resource type="AudioStream" uid="uid://v8ntss6vnevd" path="res://audio/melodies/boogie_party.ogg" id="2_ea60i"]
+
+[resource]
+script = ExtResource("1_bodv6")
+title = "Boogie Party"
+melody = ExtResource("2_ea60i")
+cover = ExtResource("1_d3hc5")
+metadata/_custom_type_script = "uid://c3uou81jtvk7i"

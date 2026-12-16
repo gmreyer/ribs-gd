@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="OriginalRecord" format=3 uid="uid://bj3hpuja25x0p"]
+
+[ext_resource type="Texture2D" uid="uid://0x7j7ivdm2sc" path="res://art/covers/deuces.png" id="1_pemsb"]
+[ext_resource type="Script" uid="uid://c3uou81jtvk7i" path="res://scripts/black_market/original_record.gd" id="1_v4bbr"]
+[ext_resource type="AudioStream" uid="uid://c2a0ymtpo42kc" path="res://audio/melodies/deuces.ogg" id="2_m3h0i"]
+
+[resource]
+script = ExtResource("1_v4bbr")
+title = "Deuces"
+melody = ExtResource("2_m3h0i")
+cover = ExtResource("1_pemsb")
+popularity = 2
+price = 100
+metadata/_custom_type_script = "uid://c3uou81jtvk7i"

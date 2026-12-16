@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="OriginalRecord" format=3 uid="uid://spqubdjut33a"]
+
+[ext_resource type="Script" uid="uid://c3uou81jtvk7i" path="res://scripts/black_market/original_record.gd" id="1_jipjl"]
+[ext_resource type="Texture2D" uid="uid://divkmx5m4taot" path="res://art/covers/maple_leaf_rag.png" id="1_xyn5w"]
+[ext_resource type="AudioStream" uid="uid://vtgo0pub8plk" path="res://audio/melodies/maple_leaf_rag.ogg" id="2_sbqsp"]
+
+[resource]
+script = ExtResource("1_jipjl")
+title = "Maple Leaf Rag"
+melody = ExtResource("2_sbqsp")
+cover = ExtResource("1_xyn5w")
+popularity = 3
+price = 220
+metadata/_custom_type_script = "uid://c3uou81jtvk7i"

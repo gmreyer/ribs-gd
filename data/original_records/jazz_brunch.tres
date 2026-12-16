@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="OriginalRecord" format=3 uid="uid://24pesqt1adr2"]
+
+[ext_resource type="Script" uid="uid://c3uou81jtvk7i" path="res://scripts/black_market/original_record.gd" id="1_0qdhq"]
+[ext_resource type="Texture2D" uid="uid://dklstm687gnn3" path="res://art/covers/jazz_brunch.png" id="1_utamd"]
+[ext_resource type="AudioStream" uid="uid://53ide15wq8i7" path="res://audio/melodies/jazz_brunch.ogg" id="2_s32nq"]
+
+[resource]
+script = ExtResource("1_0qdhq")
+title = "Jazz Brunch"
+melody = ExtResource("2_s32nq")
+cover = ExtResource("1_utamd")
+popularity = 3
+price = 200
+metadata/_custom_type_script = "uid://c3uou81jtvk7i"
