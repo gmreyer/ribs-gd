@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="OriginalRecord" format=3 uid="uid://dg1g104r4agtb"]
+
+[ext_resource type="Texture2D" uid="uid://n4cq6crf3p68" path="res://art/covers/sock_hop.png" id="1_q7awp"]
+[ext_resource type="Script" uid="uid://c3uou81jtvk7i" path="res://scripts/black_market/original_record.gd" id="1_rug2b"]
+[ext_resource type="AudioStream" uid="uid://c4gak1mwrpvjm" path="res://audio/melodies/sock_hop.ogg" id="2_g5l3c"]
+
+[resource]
+script = ExtResource("1_rug2b")
+title = "Sock Hop"
+melody = ExtResource("2_g5l3c")
+cover = ExtResource("1_q7awp")
+popularity = 4
+price = 350
+metadata/_custom_type_script = "uid://c3uou81jtvk7i"

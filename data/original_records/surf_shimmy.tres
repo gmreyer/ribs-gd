@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="OriginalRecord" format=3 uid="uid://gfbrht6s6wqc"]
+
+[ext_resource type="Script" uid="uid://c3uou81jtvk7i" path="res://scripts/black_market/original_record.gd" id="1_4vsmk"]
+[ext_resource type="Texture2D" uid="uid://l0jo32bc1roj" path="res://art/covers/surf_shimmy.png" id="1_cdt0w"]
+[ext_resource type="AudioStream" uid="uid://dhiakgma4d08b" path="res://audio/melodies/surf_shimmy.ogg" id="2_n0om0"]
+
+[resource]
+script = ExtResource("1_4vsmk")
+title = "Surf Shimmy"
+melody = ExtResource("2_n0om0")
+cover = ExtResource("1_cdt0w")
+popularity = 5
+price = 500
+metadata/_custom_type_script = "uid://c3uou81jtvk7i"

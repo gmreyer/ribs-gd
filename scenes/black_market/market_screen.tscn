@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://bynytku8secx2"]
+
+[ext_resource type="Script" uid="uid://cw188pyefrx3a" path="res://scripts/black_market/market_screen.gd" id="1_qnnie"]
+
+[node name="MarketScreen" type="VBoxContainer" unique_id=1468841592]
+script = ExtResource("1_qnnie")
+
+[node name="MoneyLabel" type="Label" parent="." unique_id=1528486129]
+layout_mode = 2
+
+[node name="OfferRow" type="HBoxContainer" parent="." unique_id=293612353]
+layout_mode = 2
+
+[node name="NothingToOffer" type="Label" parent="." unique_id=327538290]
+visible = false
+layout_mode = 2
+text = "no offers left"
