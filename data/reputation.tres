@@ -1,0 +1,119 @@
+[gd_resource type="Resource" script_class="ReputationData" format=3 uid="uid://dp2ymxkc8j27i"]
+
+[ext_resource type="Script" uid="uid://cy22q58te4vey" path="res://scripts/reputation/reputation_level_row.gd" id="1_i764q"]
+[ext_resource type="Script" uid="uid://ddvbb0c3i4iar" path="res://scripts/reputation/popularity_row.gd" id="2_g0882"]
+[ext_resource type="Script" uid="uid://bdc5ou52bawxg" path="res://scripts/reputation/copy_quality_row.gd" id="3_l8jqh"]
+[ext_resource type="Script" uid="uid://dnxgipaqxjoib" path="res://scripts/reputation/requirement_weight_row.gd" id="4_i764q"]
+[ext_resource type="Script" uid="uid://d07qwwadoew3j" path="res://scripts/reputation/reputation_data.gd" id="5_3x080"]
+
+[sub_resource type="Resource" id="Resource_dljus"]
+script = ExtResource("1_i764q")
+reputation_level = 3
+threshold = 150
+order_base = 40
+metadata/_custom_type_script = "uid://cy22q58te4vey"
+
+[sub_resource type="Resource" id="Resource_lgyr4"]
+script = ExtResource("1_i764q")
+reputation_level = 2
+threshold = 70
+order_base = 25
+next_reputation_level_row = SubResource("Resource_dljus")
+metadata/_custom_type_script = "uid://cy22q58te4vey"
+
+[sub_resource type="Resource" id="Resource_0no17"]
+script = ExtResource("1_i764q")
+reputation_level = 1
+threshold = 25
+order_base = 15
+next_reputation_level_row = SubResource("Resource_lgyr4")
+metadata/_custom_type_script = "uid://cy22q58te4vey"
+
+[sub_resource type="Resource" id="Resource_hfsms"]
+script = ExtResource("1_i764q")
+order_base = 10
+next_reputation_level_row = SubResource("Resource_0no17")
+metadata/_custom_type_script = "uid://cy22q58te4vey"
+
+[sub_resource type="Resource" id="Resource_u8rd7"]
+script = ExtResource("2_g0882")
+popularity_mult = 0.5
+metadata/_custom_type_script = "uid://ddvbb0c3i4iar"
+
+[sub_resource type="Resource" id="Resource_ty6hs"]
+script = ExtResource("2_g0882")
+popularity = 2
+popularity_mult = 0.7
+metadata/_custom_type_script = "uid://ddvbb0c3i4iar"
+
+[sub_resource type="Resource" id="Resource_777gw"]
+script = ExtResource("2_g0882")
+popularity = 3
+metadata/_custom_type_script = "uid://ddvbb0c3i4iar"
+
+[sub_resource type="Resource" id="Resource_rcip1"]
+script = ExtResource("2_g0882")
+popularity = 4
+popularity_mult = 1.5
+metadata/_custom_type_script = "uid://ddvbb0c3i4iar"
+
+[sub_resource type="Resource" id="Resource_508s5"]
+script = ExtResource("2_g0882")
+popularity = 5
+popularity_mult = 2.0
+metadata/_custom_type_script = "uid://ddvbb0c3i4iar"
+
+[sub_resource type="Resource" id="Resource_usfvc"]
+script = ExtResource("3_l8jqh")
+copy_quality = 1
+quality_mult = -1.0
+metadata/_custom_type_script = "uid://bdc5ou52bawxg"
+
+[sub_resource type="Resource" id="Resource_mntvw"]
+script = ExtResource("3_l8jqh")
+copy_quality = 2
+quality_mult = -0.5
+metadata/_custom_type_script = "uid://bdc5ou52bawxg"
+
+[sub_resource type="Resource" id="Resource_4sxpa"]
+script = ExtResource("3_l8jqh")
+metadata/_custom_type_script = "uid://bdc5ou52bawxg"
+
+[sub_resource type="Resource" id="Resource_ppfxj"]
+script = ExtResource("3_l8jqh")
+copy_quality = 4
+quality_mult = 0.5
+metadata/_custom_type_script = "uid://bdc5ou52bawxg"
+
+[sub_resource type="Resource" id="Resource_tycae"]
+script = ExtResource("3_l8jqh")
+copy_quality = 5
+quality_mult = 2.0
+metadata/_custom_type_script = "uid://bdc5ou52bawxg"
+
+[sub_resource type="Resource" id="Resource_rahyf"]
+script = ExtResource("4_i764q")
+metadata/_custom_type_script = "uid://dnxgipaqxjoib"
+
+[sub_resource type="Resource" id="Resource_cmtp2"]
+script = ExtResource("4_i764q")
+requirement_type = 1
+requirement_weight = 1.5
+metadata/_custom_type_script = "uid://dnxgipaqxjoib"
+
+[sub_resource type="Resource" id="Resource_mgpdt"]
+script = ExtResource("4_i764q")
+requirement_type = 2
+metadata/_custom_type_script = "uid://dnxgipaqxjoib"
+
+[sub_resource type="Resource" id="Resource_n00xu"]
+script = ExtResource("4_i764q")
+requirement_type = 3
+metadata/_custom_type_script = "uid://dnxgipaqxjoib"
+
+[resource]
+script = ExtResource("5_3x080")
+levels = Array[ExtResource("1_i764q")]([SubResource("Resource_hfsms"), SubResource("Resource_0no17"), SubResource("Resource_lgyr4"), SubResource("Resource_dljus")])
+popularity_multipliers = Array[ExtResource("2_g0882")]([SubResource("Resource_u8rd7"), SubResource("Resource_ty6hs"), SubResource("Resource_777gw"), SubResource("Resource_rcip1"), SubResource("Resource_508s5")])
+quality_multipliers = Array[ExtResource("3_l8jqh")]([SubResource("Resource_usfvc"), SubResource("Resource_mntvw"), SubResource("Resource_4sxpa"), SubResource("Resource_ppfxj"), SubResource("Resource_tycae")])
+requirement_weights = Array[ExtResource("4_i764q")]([SubResource("Resource_rahyf"), SubResource("Resource_cmtp2"), SubResource("Resource_mgpdt"), SubResource("Resource_n00xu")])
