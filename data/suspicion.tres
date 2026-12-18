@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="SuspicionData" format=3 uid="uid://cvloe81te0ex6"]
+
+[ext_resource type="Script" uid="uid://bdyirmqu0sgtm" path="res://scripts/suspicion/suspicion_level_row.gd" id="1_row"]
+[ext_resource type="Script" uid="uid://bw16i83pljllo" path="res://scripts/suspicion/suspicion_data.gd" id="2_data"]
+
+[sub_resource type="Resource" id="Resource_calm"]
+script = ExtResource("1_row")
+
+[sub_resource type="Resource" id="Resource_whispers"]
+script = ExtResource("1_row")
+suspicion_level = 1
+threshold = 30
+
+[sub_resource type="Resource" id="Resource_watched"]
+script = ExtResource("1_row")
+suspicion_level = 2
+threshold = 60
+
+[sub_resource type="Resource" id="Resource_danger"]
+script = ExtResource("1_row")
+suspicion_level = 3
+threshold = 100
+
+[resource]
+script = ExtResource("2_data")
+levels = Array[ExtResource("1_row")]([SubResource("Resource_calm"), SubResource("Resource_whispers"), SubResource("Resource_watched"), SubResource("Resource_danger")])
+full_day_relief = 20

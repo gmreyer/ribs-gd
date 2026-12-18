@@ -19,6 +19,7 @@ config/features=PackedStringArray("4.7", "GL Compatibility")
 XrayFilms="*uid://b0xq73hysm0qf"
 BlackMarket="*uid://bt5gifkmmwqgy"
 Reputation="*uid://y3p533ev5dbw"
+Suspicion="*res://scripts/suspicion/suspicion.gd"
 
 [rendering]
 
