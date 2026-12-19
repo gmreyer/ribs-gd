@@ -1,0 +1,105 @@
+[gd_scene format=3 uid="uid://qtikqrwkgv8f"]
+
+[ext_resource type="Script" uid="uid://c03p2pbhw8kla" path="res://scripts/record_copying/copy_session_test.gd" id="1_cst01"]
+[ext_resource type="PackedScene" uid="uid://dknkg1j5y3b2s" path="res://scenes/record_copying/copy_player.tscn" id="2_cpl01"]
+
+[node name="CopySessionTest" type="Node" unique_id=955357380]
+script = ExtResource("1_cst01")
+
+[node name="FilmList" type="ItemList" parent="." unique_id=1477767191]
+offset_left = 10.0
+offset_top = 10.0
+offset_right = 398.0
+offset_bottom = 138.0
+fixed_icon_size = Vector2i(48, 48)
+
+[node name="AddFilmButton" type="Button" parent="." unique_id=432451023]
+offset_left = 408.0
+offset_top = 10.0
+offset_right = 536.0
+offset_bottom = 50.0
+text = "+ random film"
+
+[node name="RecordCollectionList" type="ItemList" parent="." unique_id=879624667]
+offset_left = 10.0
+offset_top = 148.0
+offset_right = 398.0
+offset_bottom = 276.0
+fixed_icon_size = Vector2i(48, 48)
+
+[node name="ShapeOption" type="OptionButton" parent="." unique_id=1807296399]
+offset_left = 556.0
+offset_top = 10.0
+offset_right = 684.0
+offset_bottom = 50.0
+
+[node name="StartButton" type="Button" parent="." unique_id=1540096809]
+offset_left = 10.0
+offset_top = 350.0
+offset_right = 138.0
+offset_bottom = 390.0
+text = "start"
+
+[node name="CancelButton" type="Button" parent="." unique_id=155435915]
+offset_left = 168.0
+offset_top = 350.0
+offset_right = 296.0
+offset_bottom = 390.0
+text = "cancel"
+
+[node name="BeginCutButton" type="Button" parent="." unique_id=100656322]
+offset_left = 318.0
+offset_top = 350.0
+offset_right = 446.0
+offset_bottom = 390.0
+text = "begin cut"
+
+[node name="StepLabel" type="Label" parent="." unique_id=160385043]
+offset_left = 1004.0
+offset_top = 10.0
+offset_right = 1132.0
+offset_bottom = 50.0
+
+[node name="CleanButton" type="Button" parent="." unique_id=1792348184]
+offset_left = 1004.0
+offset_top = 350.0
+offset_right = 1132.0
+offset_bottom = 390.0
+text = "clean record"
+
+[node name="SloppyButton" type="Button" parent="." unique_id=254033825]
+offset_left = 856.0
+offset_top = 350.0
+offset_right = 984.0
+offset_bottom = 390.0
+text = "sloppy record"
+
+[node name="RandomButton" type="Button" parent="." unique_id=785419581]
+offset_left = 708.0
+offset_top = 350.0
+offset_right = 836.0
+offset_bottom = 390.0
+text = "random record"
+
+[node name="NextStepButton" type="Button" parent="." unique_id=1870107677]
+offset_left = 10.0
+offset_top = 410.0
+offset_right = 138.0
+offset_bottom = 450.0
+text = "next step"
+
+[node name="QualityLabel" type="Label" parent="." unique_id=1188313863]
+offset_left = 1004.0
+offset_top = 70.0
+offset_right = 1132.0
+offset_bottom = 110.0
+
+[node name="CopyPlayer" parent="." unique_id=1968795368 instance=ExtResource("2_cpl01")]
+
+[node name="FinishedCopyList" type="ItemList" parent="." unique_id=2037525265]
+custom_minimum_size = Vector2(388, 128)
+offset_left = 10.0
+offset_top = 500.0
+offset_right = 398.0
+offset_bottom = 628.0
+fixed_icon_size = Vector2i(48, 48)

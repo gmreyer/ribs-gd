@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://dknkg1j5y3b2s"]
+
+[ext_resource type="Script" uid="uid://x7skud52h3jy" path="res://scripts/record_copying/copy_player.gd" id="1_jh7ya"]
+
+[node name="CopyPlayer" type="Node" unique_id=699067737]
+script = ExtResource("1_jh7ya")
+
+[node name="MelodyPlayer" type="AudioStreamPlayer" parent="." unique_id=185543626]
+
+[node name="TickPlayer" type="AudioStreamPlayer" parent="." unique_id=188975821]
+max_polyphony = 4
+
+[node name="CracklePlayer" type="AudioStreamPlayer" parent="." unique_id=1426480485]

@@ -17,6 +17,7 @@ config/features=PackedStringArray("4.7", "GL Compatibility")
 
 XrayFilms="*uid://b0xq73hysm0qf"
 BlackMarket="*uid://bt5gifkmmwqgy"
+RecordCopying="*uid://8iwor6h6y1mx"
 
 [rendering]
 
