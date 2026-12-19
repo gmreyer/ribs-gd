@@ -20,6 +20,7 @@ XrayFilms="*uid://b0xq73hysm0qf"
 BlackMarket="*uid://bt5gifkmmwqgy"
 Reputation="*uid://y3p533ev5dbw"
 Suspicion="*res://scripts/suspicion/suspicion.gd"
+RecordCopying="*uid://8iwor6h6y1mx"
 
 [rendering]
 
