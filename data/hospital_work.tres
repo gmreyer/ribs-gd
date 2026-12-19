@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="HospitalWorkData" format=3 uid="uid://wkomt5bs803i"]
+
+[ext_resource type="Script" uid="uid://04p0hrtdi24h" path="res://scripts/hospital_work/hospital_work_data.gd" id="1_e1vmn"]
+
+[resource]
+script = ExtResource("1_e1vmn")
+chore_names = Array[String](["Develop films", "Archive", "Journal"])
