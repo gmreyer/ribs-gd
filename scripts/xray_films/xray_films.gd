@@ -9,12 +9,13 @@ const DATA: XrayFilmsData = preload("res://data/xray_films.tres")
 
 ## Copy of the films in the stash; change it only through add_film and take_film.
 var film_stash: Array[XrayFilm]:
-	get: return _film_stash.duplicate()
+	get:
+		return _film_stash.duplicate()
 
 var _film_stash: Array[XrayFilm] = [] # XRAY-004
-var _decks: Dictionary[XrayFilm.BodyPart, Array] = {}
-var _body_parts: Dictionary[XrayFilm.BodyPart, BodyPartRow] = {}
-var _rarities: Dictionary[XrayFilm.Rarity, RarityRow] = {}
+var _decks: Dictionary[XrayFilm.BodyPart, Array] = { }
+var _body_parts: Dictionary[XrayFilm.BodyPart, BodyPartRow] = { }
+var _rarities: Dictionary[XrayFilm.Rarity, RarityRow] = { }
 var _fallback_rarity_row: RarityRow
 var _prescription_weight_total: float = 0.0
 
@@ -22,24 +23,38 @@ var _prescription_weight_total: float = 0.0
 func _ready() -> void:
 	for body_part_row: BodyPartRow in DATA.body_parts:
 		if _body_parts.has(body_part_row.body_part):
-			push_error("%s has 2 or more instances in body parts data table" % XrayFilm.BodyPart.find_key(body_part_row.body_part))
+			push_error(
+				"%s has 2 or more instances in body parts data table"
+				% XrayFilm.BodyPart.find_key(body_part_row.body_part)
+			)
 		if body_part_row.images.is_empty():
-			push_error("%s has no images in body parts data table" % XrayFilm.BodyPart.find_key(body_part_row.body_part))
+			push_error(
+				"%s has no images in body parts data table"
+				% XrayFilm.BodyPart.find_key(body_part_row.body_part)
+			)
 		_body_parts[body_part_row.body_part] = body_part_row
 
 	for rarity_row: RarityRow in DATA.rarities:
 		if _rarities.has(rarity_row.rarity):
-			push_error("%s has 2 or more instances in rarities data table" % XrayFilm.Rarity.find_key(rarity_row.rarity))
+			push_error(
+				"%s has 2 or more instances in rarities data table"
+				% XrayFilm.Rarity.find_key(rarity_row.rarity)
+			)
 		_rarities[rarity_row.rarity] = rarity_row
 
 	for body_part: XrayFilm.BodyPart in XrayFilm.BodyPart.values():
 		if not _body_parts.has(body_part):
-			push_error("%s is not presented in body parts data table" % XrayFilm.BodyPart.find_key(body_part))
+			push_error(
+				"%s is not presented in body parts data table"
+				% XrayFilm.BodyPart.find_key(body_part)
+			)
 		_decks[body_part] = []
 
 	for rarity: XrayFilm.Rarity in XrayFilm.Rarity.values():
 		if not _rarities.has(rarity):
-			push_error("%s is not presented in rarities data table" % XrayFilm.Rarity.find_key(rarity))
+			push_error(
+				"%s is not presented in rarities data table" % XrayFilm.Rarity.find_key(rarity)
+			)
 
 	_fallback_rarity_row = RarityRow.new()
 	_fallback_rarity_row.rarity = XrayFilm.Rarity.COMMON

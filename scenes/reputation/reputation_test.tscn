@@ -1,0 +1,176 @@
+[gd_scene format=3 uid="uid://drg3i3jlwm3im"]
+
+[ext_resource type="Script" uid="uid://c7icwtnu8ttfm" path="res://scripts/reputation/reputation_test.gd" id="1_28i4r"]
+
+[node name="ReputationTest" type="Control" unique_id=301368649]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_28i4r")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=638813293]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -159.5
+offset_right = 159.5
+offset_bottom = 45.0
+grow_horizontal = 2
+
+[node name="ReputationLevelTitle" type="Label" parent="VBoxContainer" unique_id=1805183530]
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "UNKNOWN"
+
+[node name="ReputationLevelValueTitle" type="Label" parent="VBoxContainer" unique_id=300999655]
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "0"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1730756873]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.35
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Control" type="Control" parent="HBoxContainer" unique_id=1431075832]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer/Control" unique_id=1468946559]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -88.5
+offset_top = -207.0
+offset_right = 88.5
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="Label3" type="Label" parent="HBoxContainer/Control/VBoxContainer" unique_id=1797223099]
+layout_mode = 2
+text = "Качество копии: 4"
+
+[node name="HSlider3" type="HSlider" parent="HBoxContainer/Control/VBoxContainer" unique_id=1511121164]
+layout_mode = 2
+min_value = 1.0
+max_value = 5.0
+value = 4.0
+
+[node name="Label2" type="Label" parent="HBoxContainer/Control/VBoxContainer" unique_id=838993074]
+layout_mode = 2
+text = "Часть тела: PELVIS (5)"
+
+[node name="HSlider2" type="HSlider" parent="HBoxContainer/Control/VBoxContainer" unique_id=1527771523]
+layout_mode = 2
+max_value = 6.0
+value = 5.0
+
+[node name="Label" type="Label" parent="HBoxContainer/Control/VBoxContainer" unique_id=756716568]
+layout_mode = 2
+text = "Популярность: 4"
+
+[node name="HSlider" type="HSlider" parent="HBoxContainer/Control/VBoxContainer" unique_id=1880648409]
+layout_mode = 2
+min_value = 1.0
+max_value = 5.0
+value = 4.0
+tick_count = 1
+ticks_on_borders = true
+
+[node name="Button" type="Button" parent="HBoxContainer/Control/VBoxContainer" unique_id=1510756354]
+layout_mode = 2
+size_flags_horizontal = 6
+text = "Рандом"
+
+[node name="Button2" type="Button" parent="HBoxContainer/Control/VBoxContainer" unique_id=891111179]
+layout_mode = 2
+size_flags_horizontal = 6
+text = "Продажа в магазине"
+
+[node name="Control2" type="Control" parent="HBoxContainer" unique_id=1959566756]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer/Control2" unique_id=1868735308]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -78.5
+offset_top = -213.0
+offset_right = 78.5
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="Label" type="Label" parent="HBoxContainer/Control2/VBoxContainer" unique_id=1754841117]
+layout_mode = 2
+text = "Уровень заказчика"
+
+[node name="CustomerTierOption" type="OptionButton" parent="HBoxContainer/Control2/VBoxContainer" unique_id=1900000001]
+layout_mode = 2
+
+[node name="RequirementOption1" type="OptionButton" parent="HBoxContainer/Control2/VBoxContainer" unique_id=1900000002]
+layout_mode = 2
+
+[node name="RequirementOption2" type="OptionButton" parent="HBoxContainer/Control2/VBoxContainer" unique_id=1900000003]
+layout_mode = 2
+
+[node name="RequirementOption3" type="OptionButton" parent="HBoxContainer/Control2/VBoxContainer" unique_id=1900000004]
+layout_mode = 2
+
+[node name="RequirementOption4" type="OptionButton" parent="HBoxContainer/Control2/VBoxContainer" unique_id=1900000005]
+layout_mode = 2
+
+[node name="Button" type="Button" parent="HBoxContainer/Control2/VBoxContainer" unique_id=1572471685]
+layout_mode = 2
+size_flags_horizontal = 6
+text = "Рандом"
+
+[node name="Button2" type="Button" parent="HBoxContainer/Control2/VBoxContainer" unique_id=910017326]
+layout_mode = 2
+size_flags_horizontal = 6
+text = "Продажа заказа"
+
+[node name="Control3" type="Control" parent="HBoxContainer" unique_id=1947492441]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer/Control3" unique_id=1651384170]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -143.0
+offset_top = -93.0
+offset_right = 143.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="Label" type="Label" parent="HBoxContainer/Control3/VBoxContainer" unique_id=202952087]
+layout_mode = 2
+text = "Отказ: требования из блока заказа"
+
+[node name="Button" type="Button" parent="HBoxContainer/Control3/VBoxContainer" unique_id=550049837]
+layout_mode = 2
+size_flags_horizontal = 6
+text = "Рандом"
+
+[node name="Button2" type="Button" parent="HBoxContainer/Control3/VBoxContainer" unique_id=1771676072]
+layout_mode = 2
+size_flags_horizontal = 6
+text = "Отказ от заказа"

@@ -1,0 +1,88 @@
+[gd_scene format=3 uid="uid://ddivfjpo1j48q"]
+
+[ext_resource type="Script" uid="uid://qr06aa6h656m" path="res://scripts/suspicion/suspicion_test.gd" id="1_solh5"]
+
+[node name="SuspicionTest" type="Control" unique_id=1050006404]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("1_solh5")
+
+[node name="SuspicionLevelTitle" type="Label" parent="." unique_id=1361841918]
+layout_mode = 0
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -100.0
+offset_top = 24.0
+offset_right = 100.0
+offset_bottom = 64.0
+theme_override_font_sizes/font_size = 32
+text = "CALM"
+horizontal_alignment = 1
+
+[node name="DebugPanel" type="VBoxContainer" parent="." unique_id=849968238]
+custom_minimum_size = Vector2(340, 0)
+layout_mode = 0
+offset_left = 24.0
+offset_top = 96.0
+offset_right = 24.0
+offset_bottom = 96.0
+
+[node name="SuspicionDebug" type="Label" parent="DebugPanel" unique_id=1093576038]
+layout_mode = 2
+text = "suspicion (debug): 0"
+
+[node name="LevelDebug" type="Label" parent="DebugPanel" unique_id=1897227956]
+layout_mode = 2
+text = "level: CALM"
+
+[node name="CapDebug" type="Label" parent="DebugPanel" unique_id=2010734323]
+layout_mode = 2
+text = "cap: 0"
+
+[node name="HardDebug" type="Label" parent="DebugPanel" unique_id=1207693702]
+layout_mode = 2
+text = "hard level: false"
+
+[node name="InputsDebug" type="Label" parent="DebugPanel" unique_id=1363269207]
+layout_mode = 2
+text = "last inputs: -"
+
+[node name="DayPotentialLabel" type="Label" parent="DebugPanel" unique_id=660881432]
+layout_mode = 2
+text = "day_potential"
+
+[node name="DayPotentialInput" type="SpinBox" parent="DebugPanel" unique_id=547609776]
+layout_mode = 2
+max_value = 200.0
+value = 50.0
+
+[node name="CompletedWorkLabel" type="Label" parent="DebugPanel" unique_id=416768348]
+layout_mode = 2
+text = "completed_work"
+
+[node name="CompletedWorkInput" type="SpinBox" parent="DebugPanel" unique_id=98984832]
+layout_mode = 2
+max_value = 200.0
+value = 30.0
+
+[node name="PenaltiesLabel" type="Label" parent="DebugPanel" unique_id=1525226870]
+layout_mode = 2
+text = "failed_theft_penalties"
+
+[node name="FailedTheftPenaltiesInput" type="SpinBox" parent="DebugPanel" unique_id=432908662]
+layout_mode = 2
+max_value = 200.0
+
+[node name="StartSuspicionLabel" type="Label" parent="DebugPanel" unique_id=33859547]
+layout_mode = 2
+text = "start suspicion (debug)"
+
+[node name="StartSuspicionInput" type="SpinBox" parent="DebugPanel" unique_id=1942659249]
+layout_mode = 2
+max_value = 200.0
+
+[node name="SettleDayButton" type="Button" parent="DebugPanel" unique_id=15314213]
+layout_mode = 2
+text = "settle_day"

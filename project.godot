@@ -11,12 +11,15 @@ config_version=5
 [application]
 
 config/name="Ribs"
+run/main_scene="uid://d2m57q40e3h7"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 
 [autoload]
 
 XrayFilms="*uid://b0xq73hysm0qf"
 BlackMarket="*uid://bt5gifkmmwqgy"
+Reputation="*uid://y3p533ev5dbw"
+Suspicion="*res://scripts/suspicion/suspicion.gd"
 RecordCopying="*uid://8iwor6h6y1mx"
 
 [rendering]
