@@ -1,0 +1,77 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/hospital_work/hospital_work_test.gd" id="1_test"]
+
+[node name="HospitalWorkTest" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_test")
+
+[node name="Scroll" type="ScrollContainer" parent="."]
+layout_mode = 1
+anchor_bottom = 1.0
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 460.0
+offset_bottom = -16.0
+grow_vertical = 2
+
+[node name="Box" type="VBoxContainer" parent="Scroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="StatusLabel" type="Label" parent="Scroll/Box"]
+layout_mode = 2
+
+[node name="LevelLabel" type="Label" parent="Scroll/Box"]
+layout_mode = 2
+
+[node name="ResultLabel" type="Label" parent="Scroll/Box"]
+layout_mode = 2
+text = "result: -"
+
+[node name="SummaryLabel" type="Label" parent="Scroll/Box"]
+custom_minimum_size = Vector2(420, 0)
+layout_mode = 2
+text = "Day summary: -"
+autowrap_mode = 3
+
+[node name="TheftLabel" type="Label" parent="Scroll/Box"]
+custom_minimum_size = Vector2(420, 0)
+layout_mode = 2
+text = "Last theft: -"
+autowrap_mode = 3
+
+[node name="DangerCheck" type="CheckBox" parent="Scroll/Box"]
+layout_mode = 2
+text = "DANGER (hard mode)"
+
+[node name="NewShiftButton" type="Button" parent="Scroll/Box"]
+layout_mode = 2
+text = "New shift"
+
+[node name="SettleButton" type="Button" parent="Scroll/Box"]
+layout_mode = 2
+text = "Settle day"
+
+[node name="PatientsTitle" type="Label" parent="Scroll/Box"]
+layout_mode = 2
+text = "Patients"
+
+[node name="PatientsBox" type="VBoxContainer" parent="Scroll/Box"]
+layout_mode = 2
+
+[node name="ChoresTitle" type="Label" parent="Scroll/Box"]
+layout_mode = 2
+text = "Chores"
+
+[node name="ChoresBox" type="VBoxContainer" parent="Scroll/Box"]
+layout_mode = 2
+
+[node name="HardModeWarning" type="ConfirmationDialog" parent="."]
+title = "DANGER day"
+dialog_text = "Theft is harder, and a failed theft ends the game. Continue?"
